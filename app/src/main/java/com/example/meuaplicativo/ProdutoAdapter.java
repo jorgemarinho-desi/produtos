@@ -13,7 +13,7 @@ import java.util.Locale;
 
 public class ProdutoAdapter extends ArrayAdapter<Produto> {
 
-    // Construtor Corrigido
+
     public ProdutoAdapter(@NonNull Context context, @NonNull List<Produto> produtos) {
         super(context, 0, produtos);
     }
