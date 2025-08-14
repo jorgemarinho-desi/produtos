@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">Meu aplicativo</string>
+    <string name="app_name">SeuApp</string>
+    <string name="logo_desc">Logo de carregamento do SENAI</string>
+    <string name="btn_cadastrar">Cadastrar Produto</string>
+    <string name="btn_listar">Listar Produto</string>
+    <string name="btn_deletar">Deletar Produto</string>
+    <string name="btn_atualizar">Atualizar Produto</string>
 </resources>

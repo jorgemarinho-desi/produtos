@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-< xmlns:android="http://schemas.android.com/apk/res/android"
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <corners android:radius="16dp"/> <!-- Bordas arredondadas para botao -->
-    <solid android:color="@color/roxo_escuro"/>
-    <padding android:left="16dp"
-             android:right="16dp"
-             android:top="8dp"
-             android:bottom="8dp"/>
+
+    <!-- Cor de fundo -->
+    <solid android:color="#673AB7" /> <!-- roxo -->
+
+    <!-- Cantos arredondados -->
+    <corners android:radius="20dp" />
+
+    <!-- Espaçamento interno -->
+    <padding
+        android:left="16dp"
+        android:top="10dp"
+        android:right="16dp"
+        android:bottom="10dp" />
 
 </shape>

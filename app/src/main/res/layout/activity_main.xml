@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="@drawable/senaifundo"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/logo_senai_main"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="50dp"
+        android:contentDescription="Logo do SENAI"
+        android:src="@drawable/senai" />
+
+    <Button
+        android:id="@+id/btnIrParaCadastro"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Cadastrar Produto"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnIrParaListagem"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Listar Produtos"
+        android:textSize="16sp"/>
+
+</LinearLayout>
